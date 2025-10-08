@@ -1,16 +1,110 @@
-## Hi there 👋
+<!-- Top Developer Banner -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DenverCoder1/DenverCoder1/master/assets/developer.gif" width="100%" alt="developer banner">
+</p>
 
-<!--
-**CodeCrusader31/CodeCrusader31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">👋 Hey, I'm <a href="https://github.com/CodeCrusader31">Niteshwar Kumar</a></h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <em>B.Tech CSE | IIIT Senapati, Manipur (2022–2026)</em><br>
+  💻 Full-Stack Developer (Frontend-Strong) | Exploring DevOps & System Design <br>
+  🔍 Open to <b>SDE Internship Opportunities</b>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 About Me
+
+- 🧩 I build **clean, responsive, and performant** web apps using modern tech.  
+- 🎨 Strong in **frontend engineering** — turning designs into interactive user experiences.  
+- ⚙️ Skilled in **backend logic, REST APIs, and system design fundamentals.**  
+- 🚀 Exploring **DevOps, CI/CD pipelines**, and **containerization** to deploy efficiently.  
+- 💬 Ask me about **Next.js**, **C++**, **Node.js**, or **Frontend Architecture**.  
+- ⚡ Fun fact: “I believe every pixel matters — and so does every semicolon 😄.”
+
+---
+
+## 💻 Tech Stack
+
+### 🧩 Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+
+---
+
+### 🎨 Frontend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000?style=flat&logo=react&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+---
+
+### ⚙️ Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node-dot-js&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat&logo=postman&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=json-web-tokens&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-35495E?style=flat&logo=socketdotio&logoColor=white)
+![Nodemailer](https://img.shields.io/badge/Nodemailer-007ACC?style=flat&logo=gmail&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=flat&logo=googlecloud&logoColor=white)
+
+---
+
+### 🗄️ Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
+
+---
+
+### ☁️ DevOps & Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat&logo=firebase)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+
+---
+
+## 🧩 Competitive Programming
+
+- 🧠 **LeetCode:** [Profile](https://leetcode.com/u/just_nikku/)  
+- 💚 **GeeksforGeeks:** [Profile](https://www.geeksforgeeks.org/user/mahinii5yq/)  
+- ⚔️ **CodeChef:** [Profile](https://www.codechef.com/users/just_nikku)  
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/niteshwar-kumar1426/">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:niteshwarkr2056@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://github.com/CodeCrusader31">
+    <img src="https://img.shields.io/badge/GitHub-black?style=flat&logo=github" alt="GitHub">
+  </a>
+</p>
+
+---
+
+<!-- Bottom Avatar -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="280px" alt="developer coding avatar"><br>
+  <em>“Designing interfaces, writing logic, and deploying dreams 🚀”</em>
+</p>
