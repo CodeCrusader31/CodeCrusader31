@@ -10,7 +10,7 @@
 <p align="center">
   <em>B.Tech CSE | IIIT Senapati, Manipur (2022–2026)</em><br>
   💻 <b>Full-Stack Developer</b> | ⚙️ <b>Frontend Specialist</b> | 🧠 <b>Strong in DSA</b> | ☁️ <b>DevOps Learner</b><br>
-  🔍 Open to <b>SDE Internship Opportunities</b>
+  🔍 Open to <b>SDE Opportunities</b>
 </p>
 
 ---
